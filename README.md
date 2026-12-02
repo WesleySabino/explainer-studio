@@ -4,6 +4,8 @@
 
 **English** · [Português](README.pt-BR.md)
 
+**Live demo:** [explainerst.sabinolab.site](https://explainerst.sabinolab.site/)
+
 Explainer Studio is a form that writes the prompt for turning any material (a PDF, a book, a set of notes, a lecture transcript) into an explainer website. You answer as much as you want, copy the prompt, and hand it to a coding agent together with the material.
 
 The prompt carries what usually goes wrong when an agent builds this kind of site: pages that display text instead of teaching it, interactions nobody understands, languages added too late, a domain attached before its DNS existed, analytics that missed the launch, tests left in a temp folder. Each rule can come with its rationale, so the agent can handle the cases the prompt doesn't cover.

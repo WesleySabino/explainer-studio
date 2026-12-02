@@ -9,6 +9,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - Personal starting points: save branding, languages, accessibility and development answers under a name, apply all or some of those groups to any project while keeping its project-specific answers, and export or import them as files. They appear next to the built-in starting points.
 - CLI `--personal <file>` and `--groups <ids>` apply an exported starting point file.
 - English feature inventory and prioritized roadmap in `docs/FEATURES.md`, linked from both READMEs, with implemented capabilities checked and planned additions unchecked.
+- Link to the live demo at https://explainerst.sabinolab.site/ in both READMEs.
 
 ### Fixed
 
